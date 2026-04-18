@@ -1,0 +1,113 @@
+.checkout-empty {
+  text-align: center;
+  padding: 80px 20px;
+  animation: fadeUp 0.4s ease both;
+}
+.checkout-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 24px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  transition: all var(--transition);
+}
+.checkout-link:hover { background: var(--accent-light); }
+
+.checkout {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0 60px;
+  animation: fadeUp 0.4s ease both;
+}
+
+.checkout__card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 48px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.checkout__icon {
+  font-size: 36px;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.checkout__title {
+  font-family: var(--font-display);
+  font-size: 42px;
+  letter-spacing: 4px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.checkout__sub {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.checkout__summary {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.checkout__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.checkout__row--total {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-primary);
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.free { color: #16a34a; font-weight: 600; }
+
+.checkout__actions { display: flex; flex-direction: column; gap: 12px; }
+
+.checkout__btn-pay {
+  padding: 14px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: all var(--transition);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.checkout__btn-back {
+  display: block;
+  padding: 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+.checkout__btn-back:hover { border-color: var(--border-light); color: var(--text-primary); }
